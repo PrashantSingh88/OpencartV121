@@ -1,0 +1,385 @@
+15:47:37.797 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@baf1bb3: 153 ms
+15:47:37.831 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@72ed9aad: 21 ms
+15:47:37.846 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@3a095ec0: 14 ms
+15:47:37.856 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@5486887b: 10 ms
+15:47:37.868 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@4d33940d: 12 ms
+15:47:37.870 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@43cf6ea3: 0 ms
+15:56:24.654 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+15:56:25.500 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+15:56:30.181 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+15:56:30.193 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+15:56:30.197 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+15:56:31.440 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+15:56:31.442 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+15:56:31.445 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+15:59:26.633 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+15:59:27.183 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+15:59:31.463 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+15:59:31.480 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+15:59:31.483 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+15:59:32.703 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+15:59:32.704 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+15:59:32.707 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+16:08:22.453 [main] %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+16:08:23.061 [main] %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+16:08:27.891 [main] %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+16:08:27.903 [main] %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:08:27.907 [main] %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+16:08:29.118 [main] %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+16:08:29.120 [main] %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:08:29.123 [main] %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+16:13:53.531 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+16:13:54.076 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+16:13:58.823 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+16:13:58.838 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:13:58.842 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+16:14:00.133 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+16:14:00.137 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:14:00.140 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+11:26:35.092 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+11:26:35.386 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+11:26:40.013 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+11:26:40.017 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+11:26:40.019 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+11:26:40.526 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+11:26:40.527 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+11:26:40.528 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+11:53:10.315 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+11:53:10.688 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+11:53:14.954 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+11:53:14.954 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+11:53:14.963 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+11:53:15.415 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+11:53:15.417 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+11:53:15.421 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:00:50.661 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+12:00:50.984 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+12:00:53.813 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:00:53.816 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:00:53.819 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:00:54.318 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:00:54.318 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:00:54.319 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:21:59.466 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+12:21:59.999 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+12:22:04.567 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:22:04.574 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:22:04.578 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:22:05.529 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:22:05.532 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:22:05.534 {main} %-%level org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:25:08.252 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+12:28:21.609 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+12:34:05.472 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+12:34:10.423 [main] INFO  testCases.TC003_LoginDDT - *****  stating TC_003_LoginDDT  *****
+12:34:22.276 [main] INFO  testCases.TC003_LoginDDT - *****  stating TC_003_LoginDDT  *****
+12:34:33.404 [main] INFO  testCases.TC003_LoginDDT - *****  Finished TC_003_LoginDDT  *****
+12:34:33.421 [main] INFO  testCases.TC003_LoginDDT - *****  stating TC_003_LoginDDT  *****
+12:34:44.565 [main] INFO  testCases.TC003_LoginDDT - *****  stating TC_003_LoginDDT  *****
+12:34:55.764 [main] INFO  testCases.TC003_LoginDDT - *****  stating TC_003_LoginDDT  *****
+12:37:44.035 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+12:37:50.192 {main} %-%level testCases.TC003_LoginDDT -*****  stating TC_003_LoginDDT  *****
+12:38:02.060 {main} %-%level testCases.TC003_LoginDDT -*****  stating TC_003_LoginDDT  *****
+12:38:13.727 {main} %-%level testCases.TC003_LoginDDT -*****  Finished TC_003_LoginDDT  *****
+12:38:13.733 {main} %-%level testCases.TC003_LoginDDT -*****  stating TC_003_LoginDDT  *****
+12:38:25.363 {main} %-%level testCases.TC003_LoginDDT -*****  stating TC_003_LoginDDT  *****
+12:38:37.086 {main} %-%level testCases.TC003_LoginDDT -*****  stating TC_003_LoginDDT  *****
+12:44:06.747 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+12:44:12.358 {main} %-%level testCases.TC003_LoginDDT -*****  stating TC_003_LoginDDT  *****
+13:45:15.429 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+13:45:22.995 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+13:45:34.957 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+13:45:46.319 {main} %-%level testCases.TC003_LoginDDT -*****  Finished TC_003_LoginDDT  *****
+13:45:46.329 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+13:45:56.779 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+13:46:06.934 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+11:51:54.190 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\grouping.xml
+
+11:53:30.080 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\grouping.xml
+
+11:53:35.000 {main} %-%level testCases.TC002_LoginTest -******* Starting TC_002_LoginTest ********
+11:55:15.218 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\grouping.xml
+
+11:55:22.192 {main} %-%level testCases.TC002_LoginTest -******* Starting TC_002_LoginTest ********
+12:00:45.442 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+12:00:50.532 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+12:01:02.227 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+12:01:13.916 {main} %-%level testCases.TC003_LoginDDT -*****  Finished TC_003_LoginDDT  *****
+12:01:13.921 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+12:01:25.347 {main} %-%level testCases.TC003_LoginDDT -*****  Finished TC_003_LoginDDT  *****
+12:01:25.351 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+12:01:36.803 {main} %-%level testCases.TC003_LoginDDT -*****  Finished TC_003_LoginDDT  *****
+12:01:36.817 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+12:08:30.899 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+12:09:10.516 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+12:09:23.252 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+12:09:37.541 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+12:09:46.446 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+12:09:46.463 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+12:09:46.474 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+12:10:53.678 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+12:10:58.306 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+12:11:09.534 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+12:11:20.447 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+12:11:31.347 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+12:11:42.242 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+12:15:05.328 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+12:15:10.536 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+12:15:21.726 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+12:15:32.594 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+12:15:43.558 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+12:15:54.453 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+13:34:14.725 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+13:34:42.899 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+13:34:46.351 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+13:34:46.837 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+13:34:47.235 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+13:34:47.598 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+13:34:47.984 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+13:39:00.109 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+13:39:03.514 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+13:39:14.382 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+13:39:14.454 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+13:39:14.459 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+13:39:14.465 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+14:01:18.738 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+14:01:24.852 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+14:01:36.884 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+14:01:48.559 {main} %-%level testCases.TC003_LoginDDT -*****  Finished TC_003_LoginDDT  *****
+14:01:48.563 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+14:02:00.134 {main} %-%level testCases.TC003_LoginDDT -*****  Finished TC_003_LoginDDT  *****
+14:02:00.143 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+14:02:11.825 {main} %-%level testCases.TC003_LoginDDT -*****  Finished TC_003_LoginDDT  *****
+14:02:11.831 {main} %-%level testCases.TC003_LoginDDT -*****  Starting TC_003_LoginDDT  *****
+15:43:54.139 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\grouping.xml
+
+15:43:57.015 {main} %-%level testCases.TC002_LoginTest -******* Starting TC_002_LoginTest ********
+15:46:05.712 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\grouping.xml
+
+15:46:07.865 {main} %-%level testCases.TC002_LoginTest -******* Starting TC_002_LoginTest ********
+15:46:31.356 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\grouping.xml
+
+15:46:33.505 {main} %-%level testCases.TC002_LoginTest -******* Starting TC_002_LoginTest ********
+15:47:57.378 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\grouping.xml
+
+15:47:59.491 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+15:47:59.579 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On MyAccount Link..
+15:47:59.923 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked on Register Link..
+15:47:59.923 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+15:48:01.186 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+15:48:01.217 {main} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+15:50:42.514 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:50:42.519 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+15:50:42.520 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:50:42.520 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:50:42.520 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:50:42.520 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:50:42.521 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:50:42.521 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:50:42.526 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+15:50:42.533 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+15:50:42.534 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:50:42.534 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:50:42.535 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:50:42.535 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:50:42.535 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:50:42.535 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:50:42.536 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:50:42.536 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:50:42.537 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:50:42.537 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:50:42.539 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:50:42.539 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:50:42.539 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:50:42.539 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:50:42.540 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:50:42.541 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:50:42.542 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:50:42.542 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:50:42.542 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:50:42.542 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:50:42.547 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\AppData\Local\Temp\testng-eclipse--1071329818\testng-customsuite.xml
+
+15:50:42.561 {main} %-%level org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+15:50:42.703 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@4409e975: 43 ms
+15:50:42.716 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@3b2c0e88: 11 ms
+15:50:42.725 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@3e10dc6: 9 ms
+15:50:42.733 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@478ee483: 7 ms
+15:50:42.741 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@4044fb95: 8 ms
+15:50:42.741 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@aa549e5: 0 ms
+15:53:58.801 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:53:58.805 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+15:53:58.806 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:53:58.806 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:53:58.806 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:53:58.807 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:53:58.807 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:53:58.807 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:53:58.812 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+15:53:58.818 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+15:53:58.819 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:53:58.820 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:53:58.820 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:53:58.820 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:53:58.820 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:53:58.821 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:53:58.822 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:53:58.822 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:53:58.822 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:53:58.822 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:53:58.824 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:53:58.824 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:53:58.824 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:53:58.824 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:53:58.825 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:53:58.825 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:53:58.826 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:53:58.826 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:53:58.826 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:53:58.826 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:53:58.832 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\AppData\Local\Temp\testng-eclipse-1878279488\testng-customsuite.xml
+
+15:53:58.847 {main} %-%level org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+15:53:58.997 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@2a7686a7: 50 ms
+15:53:59.008 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@c1bd0be: 11 ms
+15:53:59.017 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@45e37a7e: 8 ms
+15:53:59.027 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@2974f221: 10 ms
+15:53:59.032 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@36f48b4: 5 ms
+15:53:59.034 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@5c00384f: 0 ms
+11:09:06.685 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+11:09:09.920 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+11:09:10.033 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On MyAccount Link..
+11:09:10.394 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked on Register Link..
+11:09:10.398 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+11:09:11.790 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+11:09:11.823 {main} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+11:09:13.658 {main} %-%level testCases.TC002_LoginTest -******* Starting TC_002_LoginTest ********
+14:20:11.918 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\grouping.xml
+
+14:20:16.688 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+14:20:16.794 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On MyAccount Link..
+14:20:17.182 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked on Register Link..
+14:20:17.185 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+14:20:18.420 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+14:20:18.460 {main} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+14:20:20.573 {main} %-%level testCases.TC002_LoginTest -******* Starting TC_002_LoginTest ********
+14:45:17.459 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\grouping.xml
+
+14:45:17.461 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\grouping.xml
+
+14:45:27.700 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+14:45:27.742 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+14:45:27.958 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On MyAccount Link..
+14:45:27.991 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On MyAccount Link..
+14:45:28.523 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked on Register Link..
+14:45:28.529 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+14:45:28.599 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked on Register Link..
+14:45:28.604 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+14:45:31.772 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+14:45:31.799 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+14:45:31.849 {main} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+14:45:31.859 {main} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+14:45:35.125 {main} %-%level testCases.TC002_LoginTest -******* Starting TC_002_LoginTest ********
+14:45:35.348 {main} %-%level testCases.TC002_LoginTest -******* Starting TC_002_LoginTest ********
+15:58:35.605 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+15:58:39.864 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+15:58:39.948 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On MyAccount Link..
+15:58:40.339 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked on Register Link..
+15:58:40.341 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+15:58:41.571 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+15:58:41.614 {main} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+15:58:43.540 {main} %-%level testCases.TC002_LoginTest -******* Starting TC_002_LoginTest ********
+16:00:35.578 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+16:00:39.631 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+16:00:39.838 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On MyAccount Link..
+16:00:40.257 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked on Register Link..
+16:00:40.260 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+16:00:41.832 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+16:00:41.878 {main} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+16:00:43.955 {main} %-%level testCases.TC002_LoginTest -******* Starting TC_002_LoginTest ********
+11:17:27.936 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\grid.xml
+
+11:17:28.317 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+18:40:23.511 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+18:40:23.833 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On MyAccount Link..
+18:40:24.330 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked on Register Link..
+18:40:24.365 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+18:40:26.761 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+18:40:26.825 {main} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+18:40:29.639 {main} %-%level testCases.TC002_LoginTest -******* Starting TC_002_LoginTest ********
+11:45:48.800 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+11:45:48.981 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On MyAccount Link..
+11:45:49.421 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked on Register Link..
+11:45:49.426 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+11:45:51.300 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+11:45:51.355 {main} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+11:45:53.890 {main} %-%level testCases.TC002_LoginTest -******* Starting TC_002_LoginTest ********
+12:01:13.208 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+12:01:13.302 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On MyAccount Link..
+12:01:13.632 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked on Register Link..
+12:01:13.635 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....

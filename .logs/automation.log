@@ -1,0 +1,31 @@
+18:07:40.040 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:07:40.043 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:07:40.045 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:07:40.045 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:07:40.045 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:07:40.045 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:07:40.048 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:07:40.048 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:07:40.048 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:07:40.048 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:07:40.049 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:07:40.049 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:07:40.051 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:07:40.052 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+18:07:40.052 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:07:40.052 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:07:40.057 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\AppData\Local\Temp\testng-eclipse--1726738596\testng-customsuite.xml
+
+18:07:40.073 {main} %-%level org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+18:07:42.354 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+18:07:42.448 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On Register Link
+18:07:42.807 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+18:07:44.061 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+18:07:44.098 {main} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+18:07:44.367 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@3a627c80: 44 ms
+18:07:44.369 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@65004ff6: 2 ms
+18:07:44.376 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@444548a0: 6 ms
+18:07:44.381 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@415156bf: 5 ms
+18:07:44.387 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2fc07784: 5 ms
+18:07:44.387 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@353efdbf: 0 ms

@@ -1,0 +1,488 @@
+18:11:11.001 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+18:11:11.004 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+18:11:11.005 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:11:11.005 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:11:11.006 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:11:11.006 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:11:11.009 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:11:11.009 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:11:11.015 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+18:11:11.023 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+18:11:11.023 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:11:11.024 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:11:11.024 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:11:11.024 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:11:11.024 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:11:11.024 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:11:11.026 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:11:11.026 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:11:11.026 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:11:11.026 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:11:11.029 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:11:11.029 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:11:11.029 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:11:11.029 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:11:11.030 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:11:11.030 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:11:11.031 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:11:11.031 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:11:11.031 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:11:11.032 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:11:11.037 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\AppData\Local\Temp\testng-eclipse-1969077260\testng-customsuite.xml
+
+18:11:11.051 {main} %-%level org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+18:11:13.465 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+18:11:13.562 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On Register Link
+18:11:13.913 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+18:11:15.245 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+18:11:15.286 {main} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+18:11:15.553 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@677b8e13: 40 ms
+18:11:15.555 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@40ee0a22: 1 ms
+18:11:15.559 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@65004ff6: 4 ms
+18:11:15.564 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@55b8dbda: 4 ms
+18:11:15.570 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@22d1886d: 6 ms
+18:11:15.570 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@7df60067: 0 ms
+18:32:04.363 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+18:32:04.374 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+18:32:04.377 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:32:04.378 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:32:04.379 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:32:04.379 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:32:04.380 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:32:04.380 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:32:04.398 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 13 ms.
+18:32:04.419 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 20 ms.
+18:32:04.422 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+18:32:04.422 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:32:04.423 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:32:04.423 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:32:04.424 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:32:04.424 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:32:04.429 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:32:04.429 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:32:04.430 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:32:04.430 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:32:04.437 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:32:04.438 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:32:04.438 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:32:04.438 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:32:04.440 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:32:04.441 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:32:04.447 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:32:04.448 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:32:04.448 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:32:04.450 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:32:04.464 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\AppData\Local\Temp\testng-eclipse-1786534950\testng-customsuite.xml
+
+18:32:04.503 {main} %-%level org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 12 ms.
+18:32:08.819 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+18:32:09.032 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On Register Link
+18:32:09.524 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+18:32:11.676 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+18:32:11.756 {main} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+18:32:12.342 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@40ee0a22: 104 ms
+18:32:12.346 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@67dba613: 2 ms
+18:32:12.358 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@67001148: 12 ms
+18:32:12.370 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@2dbd803f: 12 ms
+18:32:12.381 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@529cfee5: 11 ms
+18:32:12.382 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@7ca0863b: 1 ms
+12:51:55.163 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\AppData\Local\Temp\testng-eclipse--536817583\testng-customsuite.xml"
+12:51:55.380 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:51:55.384 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+12:51:55.385 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:51:55.386 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:51:55.386 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:51:55.386 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:51:55.387 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:51:55.387 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:51:55.395 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+12:51:55.404 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 9 ms.
+12:51:55.407 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:51:55.407 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:51:55.408 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:51:55.408 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:51:55.408 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:51:55.408 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:51:55.410 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:51:55.410 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:51:55.410 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:51:55.410 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:51:55.414 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:51:55.414 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:51:55.414 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:51:55.414 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:51:55.416 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:51:55.417 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:51:55.418 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:51:55.419 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:51:55.419 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:51:55.419 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:51:55.426 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\AppData\Local\Temp\testng-eclipse--536817583\testng-customsuite.xml
+
+12:51:55.444 {main} %-%level org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+12:51:58.733 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+12:51:58.840 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On Register Link
+12:51:59.170 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+12:52:00.421 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+12:52:10.461 {main} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+12:52:10.770 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@3b569985: 50 ms
+12:52:10.771 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@3e48e859: 1 ms
+12:52:10.778 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@af78c87: 6 ms
+12:52:10.783 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@6f667ad1: 5 ms
+12:52:10.788 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@151335cb: 4 ms
+12:52:10.788 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@4a7761b1: 0 ms
+12:53:34.139 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\AppData\Local\Temp\testng-eclipse--920842957\testng-customsuite.xml"
+12:53:34.320 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:53:34.322 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+12:53:34.323 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:53:34.323 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:53:34.324 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:53:34.324 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:53:34.324 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:53:34.324 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:53:34.329 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+12:53:34.335 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+12:53:34.336 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:53:34.337 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+12:53:34.337 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:53:34.337 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:53:34.338 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:53:34.338 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:53:34.339 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:53:34.339 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:53:34.339 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:53:34.339 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:53:34.341 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:53:34.341 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:53:34.341 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:53:34.341 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:53:34.342 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:53:34.342 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:53:34.343 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:53:34.343 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:53:34.344 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:53:34.344 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:53:34.349 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\AppData\Local\Temp\testng-eclipse--920842957\testng-customsuite.xml
+
+12:53:34.364 {main} %-%level org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+12:53:36.944 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+12:53:37.033 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On Register Link
+12:53:37.380 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+12:53:38.519 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+12:53:48.565 {main} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+12:53:48.878 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@3b569985: 44 ms
+12:53:48.879 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@3e48e859: 1 ms
+12:53:48.886 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@af78c87: 7 ms
+12:53:48.892 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@6f667ad1: 6 ms
+12:53:48.897 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@151335cb: 5 ms
+12:53:48.898 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@4a7761b1: 1 ms
+12:56:43.623 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\AppData\Local\Temp\testng-eclipse--92403599\testng-customsuite.xml"
+12:56:43.809 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+12:56:43.812 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+12:56:43.813 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:56:43.813 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:56:43.814 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:56:43.814 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:56:43.814 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:56:43.814 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:56:43.820 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+12:56:43.827 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 7 ms.
+12:56:43.828 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:56:43.828 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:56:43.829 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:56:43.829 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:56:43.829 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:56:43.829 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:56:43.831 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:56:43.831 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:56:43.831 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:56:43.831 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:56:43.834 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:56:43.834 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:56:43.834 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:56:43.834 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:56:43.835 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:56:43.835 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:56:43.837 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:56:43.837 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:56:43.837 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:56:43.837 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:56:43.843 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\AppData\Local\Temp\testng-eclipse--92403599\testng-customsuite.xml
+
+12:56:43.859 {main} %-%level org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+12:56:46.306 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+12:56:46.391 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On Register Link
+12:56:46.845 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+12:56:48.041 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+12:56:58.342 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@8c46918: 43 ms
+12:56:58.355 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@476ec9d0: 12 ms
+12:56:58.365 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@41c204a0: 10 ms
+12:56:58.374 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@3c7cfcbb: 9 ms
+12:56:58.384 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@6daf2337: 9 ms
+12:56:58.384 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@24fabd0f: 0 ms
+12:59:32.772 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\AppData\Local\Temp\testng-eclipse--1084272584\testng-customsuite.xml"
+12:59:32.947 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:59:32.948 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:59:32.950 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:59:32.950 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:59:32.950 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:59:32.950 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:59:32.950 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:59:32.950 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:59:32.956 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+12:59:32.964 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 8 ms.
+12:59:32.965 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:59:32.965 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:59:32.965 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:59:32.965 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:59:32.966 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:59:32.966 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:59:32.967 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:59:32.967 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:59:32.967 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:59:32.967 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:59:32.970 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:59:32.970 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:59:32.970 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:59:32.970 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:59:32.971 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:59:32.971 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:59:32.972 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:59:32.972 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:59:32.972 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:59:32.972 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:59:32.978 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\AppData\Local\Temp\testng-eclipse--1084272584\testng-customsuite.xml
+
+12:59:32.992 {main} %-%level org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+12:59:35.375 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+12:59:35.490 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On Register Link
+12:59:35.902 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+12:59:37.186 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+12:59:47.469 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@8c46918: 51 ms
+12:59:47.485 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@476ec9d0: 14 ms
+12:59:47.497 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@41c204a0: 12 ms
+12:59:47.509 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@3c7cfcbb: 11 ms
+12:59:47.521 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@6daf2337: 12 ms
+12:59:47.522 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@24fabd0f: 0 ms
+13:14:12.367 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\AppData\Local\Temp\testng-eclipse-471727468\testng-customsuite.xml"
+13:14:12.535 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:14:12.536 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+13:14:12.537 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:14:12.537 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:14:12.537 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:14:12.538 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:14:12.538 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:14:12.538 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:14:12.544 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+13:14:12.550 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+13:14:12.551 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:14:12.553 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+13:14:12.553 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:14:12.553 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:14:12.553 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:14:12.553 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:14:12.555 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:14:12.555 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:14:12.555 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:14:12.555 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:14:12.557 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:14:12.557 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:14:12.558 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:14:12.558 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:14:12.559 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:14:12.559 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:14:12.560 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:14:12.560 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:14:12.561 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:14:12.561 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:14:12.567 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\AppData\Local\Temp\testng-eclipse-471727468\testng-customsuite.xml
+
+13:14:12.579 {main} %-%level org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+13:14:15.036 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+13:14:15.120 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On Register Link
+13:14:15.478 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+13:14:17.012 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+13:14:17.045 {main} %-%level testCases.TC001_AccountRegistrationTest -Test Failed..
+13:14:17.045 {main} %-%level testCases.TC001_AccountRegistrationTest -Debug logs..
+13:14:17.315 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@562c877a: 44 ms
+13:14:17.326 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@1965539b: 11 ms
+13:14:17.333 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@2bcec6a6: 7 ms
+13:14:17.341 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@37fdfb05: 7 ms
+13:14:17.349 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@476ec9d0: 8 ms
+13:14:17.349 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@325bb9a6: 0 ms
+14:48:07.170 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+14:48:07.777 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+14:48:07.887 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+14:49:37.836 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+14:49:38.303 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+14:49:38.405 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+14:51:38.516 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+14:51:38.988 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+14:51:39.096 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+14:52:37.707 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+14:52:38.155 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+14:52:38.266 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+14:56:23.315 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+14:56:23.862 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+14:56:23.969 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+15:01:42.809 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+15:01:43.262 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+15:01:49.335 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+15:01:49.533 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On Register Link
+15:01:50.340 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+15:01:56.365 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+15:01:56.421 {main} %-%level testCases.TC001_AccountRegistrationTest -Test Failed..
+15:01:56.422 {main} %-%level testCases.TC001_AccountRegistrationTest -Debug logs..
+15:03:07.790 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+15:03:08.243 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+15:03:11.738 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+15:03:11.927 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On Register Link
+15:03:12.523 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+15:03:14.850 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+15:03:14.908 {main} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+15:05:10.699 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+15:05:11.149 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+15:05:14.356 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+15:05:14.542 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On Register Link
+15:05:15.218 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+15:05:17.787 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+15:05:17.882 {main} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+15:06:50.426 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+15:06:50.898 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+15:06:51.007 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+15:09:07.191 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+15:09:07.641 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+15:09:07.748 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+15:13:22.406 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+15:13:22.854 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+15:13:26.560 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+15:13:26.739 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On Register Link
+15:13:27.209 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+15:13:29.495 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+15:13:29.564 {main} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+15:13:56.817 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+15:13:57.250 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+15:14:05.064 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+15:14:05.255 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On Register Link
+15:14:05.753 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+15:14:07.795 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+15:14:07.869 {main} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+15:14:56.491 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+15:14:56.926 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+15:15:00.260 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+15:15:00.449 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On Register Link
+15:15:00.999 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+15:15:03.663 {main} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+15:15:03.684 {main} %-%level testCases.TC001_AccountRegistrationTest -Test Failed..
+15:15:03.685 {main} %-%level testCases.TC001_AccountRegistrationTest -Debug logs..
+15:29:27.551 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\crossbrowsertesting.xml"
+15:29:28.199 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\crossbrowsertesting.xml
+
+15:29:33.128 {TestNG-tests-2} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+15:29:33.391 {TestNG-tests-2} %-%level testCases.TC001_AccountRegistrationTest -Clicked On Register Link
+15:29:34.015 {TestNG-tests-2} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+15:29:34.511 {TestNG-tests-1} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+15:29:34.787 {TestNG-tests-1} %-%level testCases.TC001_AccountRegistrationTest -Clicked On Register Link
+15:29:35.814 {TestNG-tests-1} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+15:29:36.495 {TestNG-tests-2} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+15:29:36.571 {TestNG-tests-2} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+15:29:38.297 {TestNG-tests-1} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+15:29:38.351 {TestNG-tests-1} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+15:32:31.435 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\crossbrowsertesting.xml"
+15:32:31.935 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\crossbrowsertesting.xml
+
+15:32:43.587 {TestNG-tests-1} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+15:32:43.837 {TestNG-tests-1} %-%level testCases.TC001_AccountRegistrationTest -Clicked On Register Link
+15:32:44.585 {TestNG-tests-2} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+15:32:44.752 {TestNG-tests-2} %-%level testCases.TC001_AccountRegistrationTest -Clicked On Register Link
+15:32:44.771 {TestNG-tests-1} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+15:32:45.681 {TestNG-tests-2} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+15:32:47.717 {TestNG-tests-2} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+15:32:47.774 {TestNG-tests-2} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+15:32:48.452 {TestNG-tests-1} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+15:32:48.518 {TestNG-tests-1} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+15:33:19.031 {TestNG-tests-3} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+15:33:19.173 {TestNG-tests-3} %-%level testCases.TC001_AccountRegistrationTest -Clicked On Register Link
+15:33:20.175 {TestNG-tests-3} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+15:33:22.123 {TestNG-tests-3} %-%level testCases.TC001_AccountRegistrationTest -Validating expected message
+15:33:22.163 {TestNG-tests-3} %-%level testCases.TC001_AccountRegistrationTest -*****  Finished TC001_AccountRegistrationTest ******
+15:52:20.229 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\crossbrowsertesting.xml"
+15:52:20.774 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\crossbrowsertesting.xml
+
+15:53:09.745 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\crossbrowsertesting.xml"
+15:53:10.253 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\crossbrowsertesting.xml
+
+15:53:45.867 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+15:53:46.318 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+15:54:58.816 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+15:54:59.267 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+15:57:52.777 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+15:57:52.969 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+16:02:10.554 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+16:02:10.750 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+16:03:10.613 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+16:03:10.806 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+16:03:53.605 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+16:03:53.796 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+18:10:44.378 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+18:10:44.908 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+18:13:37.724 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+18:13:37.919 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+18:27:01.353 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"
+18:27:01.549 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml
+
+18:29:30.193 {main} %-%level org.testng.TestNG -suiteXmlPath: "C:\Users\Prashant\eclipse-workspace\OpencartV121\master.xml"

@@ -1,0 +1,45 @@
+18:04:32.135 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:32.139 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:04:32.139 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:32.140 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:04:32.140 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:32.141 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:04:32.142 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:32.144 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:04:32.144 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:32.144 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:04:32.145 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:32.145 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:04:32.145 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:32.148 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:04:32.148 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:32.148 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:04:32.148 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:32.154 {main} %-%level org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\Prashant\AppData\Local\Temp\testng-eclipse-732147296\testng-customsuite.xml
+
+18:04:32.166 {main} %-%level org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+18:04:34.336 {main} %-%level testCases.TC001_AccountRegistrationTest -***** Starting TC001_AccountRegistrationTest *****
+18:04:34.447 {main} %-%level testCases.TC001_AccountRegistrationTest -Clicked On Register Link
+18:04:34.775 {main} %-%level testCases.TC001_AccountRegistrationTest -Providing customer Details....
+18:04:45.207 {main} %-%level testCases.TC001_AccountRegistrationTest -Test Failed
+18:04:45.503 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@31cb96e1: 47 ms
+18:04:45.517 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@55cff952: 14 ms
+18:04:45.529 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@2bfbffb2: 12 ms
+18:04:45.538 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@398474a2: 7 ms
+18:04:45.548 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@72fe8a4f: 10 ms
+18:04:45.549 {main} %-%level org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@43effd89: 0 ms
+18:07:40.021 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:07:40.025 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+18:07:40.026 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:07:40.026 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:07:40.027 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:07:40.027 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:07:40.027 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:07:40.027 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:07:40.032 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+18:07:40.038 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+18:07:40.039 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:07:40.040 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+18:07:40.040 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:07:40.040 {main} %-%level org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
